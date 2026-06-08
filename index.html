@@ -127,11 +127,11 @@
         
         <!-- max-w-7xlのサイズ制限を解除し、常にPCの横幅いっぱいに動画を表示 -->
         <div class="w-full aspect-video max-h-[calc(100vh-80px)] flex items-center justify-center relative group">
-            <!-- 変更点：ユーザーが自分で音量オンにするまで、初期状態を消音（muted）に設定しました -->
+            <!-- 変更点：末尾に「#t=0.001」パラメータを指定し、ポスター（サムネイル）代わりに動画の開始1フレーム目を自動表示します -->
             <video 
                 id="hero-video"
-                src="https://asulever.com/wp-content/uploads/2026/06/prmovie.mp4" 
-                poster="/gorillasales/aihero-avatar.png"
+                src="https://asulever.com/wp-content/uploads/2026/06/prmovie.mp4#t=0.001" 
+                preload="metadata"
                 loop 
                 playsinline
                 controls
