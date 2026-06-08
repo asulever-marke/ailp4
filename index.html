@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ja" style="scroll-behavior:smooth">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5C43BH96');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QBGFMHJBK6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-QBGFMHJBK6');
+  </script>
+
+  <meta charSet="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ゴリラセールス | これがAI商談。終わらない追客リストを閉じ、新しい営業のスタンダードへ。</title>
+  <meta name="description" content="AI商談で営業を変える。顧客の熱狂が最高潮に達する瞬間を逃さない。AIがヒアリングから日程調整まですべてをその場で完結させます。" />
+  <link rel="canonical" href="https://asulever.com/gorillasales/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://asulever.com/gorillasales/" />
+  <meta property="og:title" content="ゴリラセールス | これがAI商談。" />
+  <meta property="og:description" content="終わらない追客リストを閉じ、新しい営業のスタンダードへ。AIがヒアリングから日程調整まですべてをその場で完結。" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:image" content="https://asulever.com/gorillasales/opengraph-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://asulever.com/gorillasales/twitter-image.png" />
+  <link class="icon" href="/gorillasales/favicon.ico" type="image/x-icon" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans JP', ui-sans-serif, system-ui, sans-serif !important;
+    }
+    
+    /* 浮遊アニメーション設定（カウンターカードだけに適用してフワフワ演出） */
+    @keyframes heroFloat {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-12px) rotate(0.6deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    .animate-float {
+      animation: heroFloat 6s ease-in-out infinite;
+    }
+
+    /* PCの両サイドで会話に合わせて繊細に波打つ音声波形（淡い水色の細いライン） */
+    @keyframes voiceWave {
+      0%, 100% { transform: scaleY(0.2); opacity: 0.25; }
+      50% { transform: scaleY(1); opacity: 0.75; }
+    }
+    .voice-bar {
+      display: inline-block;
+      width: 2px;
+      border-radius: 9999px;
+      transform-origin: center;
+      animation: voiceWave 1.2s ease-in-out infinite;
+      background-color: rgba(125, 211, 252, 0.65);
+      box-shadow: 0 0 4px rgba(186, 230, 253, 0.2);
+    }
+
+    /* CTAボタンのじんわ〜り水色発光（波形連動リップルエフェクト） */
+    @keyframes ctaGlow {
+      0%, 100% { 
+        box-shadow: 0 4px 15px rgba(125, 211, 252, 0.2), 0 10px 30px -5px rgba(0, 0, 0, 0.15);
+        border-color: rgba(125, 211, 252, 0.3);
+      }
+      50% { 
+        box-shadow: 0 0 32px rgba(125, 211, 252, 0.8), 0 10px 30px -5px rgba(0, 0, 0, 0.15);
+        border-color: rgba(125, 211, 252, 0.65);
+      }
+    }
+    .animate-cta-glow {
+      animation: ctaGlow 2.5s ease-in-out infinite;
+    }
+
+    /* ロードマップ無限ループスクロール（∞）のスタイル */
+    .solutions-marquee {
+      will-change: transform;
+    }
+  </style>
+</head>
+
+<body class="font-sans antialiased bg-white text-gray-800 overflow-x-hidden">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5C43BH96"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-[12px] border-b border-black/5">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between"><a
+        class="text-2xl font-black tracking-tight text-gray-900 bg-white"
+        href="https://asulever.com/gorillasales/">ゴリラセールス<span class="text-xl" role="img"
+          aria-label="バナナ">🍌</span></a>
+      <nav class="hidden md:flex items-center space-x-10 text-sm font-bold text-gray-600"><a href="#impact"
+          class="hover:text-gray-900 transition-colors">導入メリット</a><a href="#features"
+          class="hover:text-gray-900 transition-colors">変革の仕組み</a><a href="#solutions"
+          class="hover:text-gray-900 transition-colors">ロードマップ</a><a href="#cta-section"
+          class="hover:text-gray-900 transition-colors">カウントダウン（先行登録）</a></nav><a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSc-Psbz2XfLETN53LKhJX1JbR2PTxeBsJ8K8xbhOZ-ZEaFCmw/viewform?usp=pp_url&amp;entry.1784218845=lp"
+        target="_blank" rel="noopener noreferrer"
+        class="bg-gray-900 text-white px-8 py-3 rounded-full text-sm font-bold hover:-translate-y-1 hover:shadow-lg transition-all duration-300">ウェイティングリスト登録</a>
+    </div>
+  </header>
+
+  <main class="pt-20">
+
+    <!-- ヒーローセクション：動画全体が完璧にフィットし、余白が周囲（白背景）と同化する全幅フルスクリーン仕様 -->
+    <section id="hero" class="w-full flex items-center justify-center bg-white overflow-hidden">
+        
+        <!-- max-w-7xlのサイズ制限を解除し、常にPCの横幅いっぱいに動画を表示 -->
+        <div class="w-full aspect-video max-h-[calc(100vh-80px)] flex items-center justify-center relative group">
+            <!-- 変更点：ユーザーが自分で音量オンにするまで、初期状態を消音（muted）に設定しました -->
+            <video 
+                id="hero-video"
+                src="https://asulever.com/wp-content/uploads/2026/06/prmovie.mp4" 
+                poster="/gorillasales/aihero-avatar.png"
+                loop 
+                playsinline
+                controls
+                muted
+                class="w-full h-full object-contain z-0"
+            ></video>
+
+            <!-- 再生マークオーバーレイ（動画が一時停止または未再生時に中央に表示） -->
+            <div id="video-overlay" class="absolute inset-0 flex items-center justify-center z-10 cursor-pointer bg-black/5 hover:bg-black/15 transition-all duration-300">
+                <div class="w-20 h-20 md:w-24 md:h-24 flex items-center justify-center bg-yellow-400 text-gray-900 rounded-full shadow-[0_12px_40px_rgba(250,204,21,0.6)] hover:scale-110 transition-transform duration-300">
+                    <!-- プレイマーク（三角）SVG -->
+                    <svg class="w-10 h-10 md:w-12 md:h-12 ml-1.5 text-gray-900 fill-current" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 特設アナウンスセクション（動画の直下、成果セクションの上に設置） -->
+    <section id="announcement" class="py-16 bg-slate-50 border-b border-gray-100">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+            
+            <!-- キャッチコピーエリア -->
+            <div class="space-y-4">
+                <h1 class="leading-tight">
+                    <div class="flex items-baseline justify-center mb-2">
+                        <span class="text-6xl lg:text-7xl font-[900] tracking-tighter drop-shadow-sm font-['Plus_Jakarta_Sans'] text-blue-600">AI</span>
+                        <span class="text-4xl md:text-6xl font-black text-gray-900 tracking-tighter ml-3 lg:ml-5">商談で、</span>
+                    </div>
+                    <div class="text-3xl md:text-5xl lg:text-5xl font-[900] text-gray-900 tracking-tight leading-normal">
+                        営業を次のステージへ。
+                    </div>
+                </h1>
+                
+                <div class="flex items-center justify-center space-x-4 py-1 w-full max-w-[26rem] mx-auto">
+                    <div class="h-[1px] bg-gray-300 flex-1"></div>
+                    <span class="text-xl font-black tracking-[0.3em] text-gray-800">ゴリラセールス</span>
+                    <div class="h-[1px] bg-gray-300 flex-1"></div>
+                </div>
+            </div>
+
+            <!-- ウェビナー開催情報とカウンタータイマー（中央寄せ、バランス良く調整） -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-3xl mx-auto pt-4 text-left">
+                <!-- 左側：ウェビナー情報 -->
+                <div class="space-y-4 flex flex-col items-center md:items-start">
+                    <div class="inline-block border border-blue-400 rounded-lg px-5 py-2 bg-white shadow-sm">
+                        <span class="text-blue-500 font-black text-xs lg:text-sm tracking-widest block">
+                            ローンチ 特別ウェビナー開催決定
+                        </span>
+                    </div>
+
+                    <div id="date-info-section" class="flex items-center gap-2.5 text-gray-800">
+                        <i data-lucide="calendar" class="w-6 h-6 text-blue-400"></i>
+                        <span class="text-2xl lg:text-3xl font-black tracking-tight font-['Plus_Jakarta_Sans']">6.24</span>
+                        <span class="text-base font-bold mt-1">(水)</span>
+                        <span class="text-xl lg:text-2xl font-black ml-1 font-['Plus_Jakarta_Sans']">12:00〜</span>
+                    </div>
+                    
+                    <div class="inline-block bg-blue-50 text-blue-600 text-xs font-bold px-2.5 py-1.5 rounded border border-blue-100 shadow-sm whitespace-nowrap">
+                        参加無料・オンライン
+                    </div>
+                </div>
+
+                <!-- 右側：タイマー表示 -->
+                <div class="flex justify-center md:justify-end w-full">
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm w-full max-w-[19rem] space-y-2.5">
+                        <div class="text-xs font-black text-gray-500 tracking-wider text-center">
+                            ウェビナー開催まであと
+                        </div>
+                        
+                        <div class="flex justify-center items-center space-x-1.5 text-blue-600 tabular-nums">
+                            <div class="flex flex-col items-center w-9">
+                                <span id="timer-days" class="text-xl lg:text-2xl font-[900] tracking-tighter drop-shadow-sm font-['Plus_Jakarta_Sans']">00</span>
+                                <span class="text-[9px] text-gray-400 font-bold tracking-widest mt-0.5">日</span>
+                            </div>
+                            <span class="text-xs font-black pb-3 text-blue-600/40">:</span>
+                            <div class="flex flex-col items-center w-10">
+                                <span id="timer-hours" class="text-xl lg:text-2xl font-[900] tracking-tighter drop-shadow-sm font-['Plus_Jakarta_Sans']">00</span>
+                                <span class="text-[9px] text-gray-400 font-bold tracking-widest mt-0.5">時間</span>
+                            </div>
+                            <span class="text-xs font-black pb-3 text-blue-600/40">:</span>
+                            <div class="flex flex-col items-center w-9">
+                                <span id="timer-minutes" class="text-xl lg:text-2xl font-[900] tracking-tighter drop-shadow-sm font-['Plus_Jakarta_Sans']">00</span>
+                                <span class="text-[9px] text-gray-400 font-bold tracking-widest mt-0.5">分</span>
+                            </div>
+                            <span class="text-xs font-black pb-3 text-blue-600/40">:</span>
+                            <div class="flex flex-col items-center w-9">
+                                <span id="timer-seconds" class="text-xl lg:text-2xl font-[900] tracking-tighter drop-shadow-sm font-['Plus_Jakarta_Sans']">00</span>
+                                <span class="text-[9px] text-gray-400 font-bold tracking-widest mt-0.5">秒</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 優先アクセス情報登録ボタン -->
+            <div class="w-full flex justify-center max-w-[28rem] mx-auto pt-4">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-Psbz2XfLETN53LKhJX1JbR2PTxeBsJ8K8xbhOZ-ZEaFCmw/viewform?usp=pp_url&amp;entry.1784218845=lp" 
+                   target="_blank" rel="noopener noreferrer"
+                   class="group w-full bg-gray-900 text-white px-8 py-4 rounded-2xl border border-white/10 hover:-translate-y-1 hover:bg-blue-600 hover:shadow-[0_20px_45px_rgba(59,130,246,0.4)] transition-all duration-300 flex items-center justify-between gap-4 animate-cta-glow">
+                   <div class="flex flex-col text-left">
+                       <span class="text-[10px] tracking-widest text-blue-400 font-black uppercase mb-0.5 font-['Plus_Jakarta_Sans']">Priority Access</span>
+                       <span class="text-base md:text-md lg:text-lg font-black tracking-tight leading-tight">AI商談の新しい情報を受け取る</span>
+                   </div>
+                   <span class="inline-block transform group-hover:translate-x-2 transition-transform duration-300 text-2xl font-medium">→</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 導入成果セクション -->
+    <section id="impact" class="max-w-7xl mx-auto px-6 py-24 rounded-[40px] my-12 bg-white">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-6xl font-black mb-8 tracking-tighter text-gray-900 leading-tight"><span
+            class="inline-block break-keep">AI商談が生み出す</span><span class="inline-block break-keep">圧倒的な成果</span></h2>
+        <p class="text-gray-500 font-bold tracking-widest uppercase text-sm">Quantifiable Impact of AI Sales</p>
+      </div>
+      <div class="flex flex-col lg:flex-row gap-12">
+        <div class="w-full lg:w-1/3 flex flex-col gap-4"><button type="button"
+            class="text-left p-6 rounded-2xl border-2 transition-all font-bold border-blue-500 bg-blue-50">
+            <div class="text-blue-600 text-sm mb-2 tracking-wider uppercase font-black">01. Conversion Rate</div>
+            <div class="text-xl">案件化率の最大化</div>
+          </button><button type="button"
+            class="text-left p-6 rounded-2xl border-2 transition-all font-bold border-transparent hover:bg-gray-50 bg-white">
+            <div class="text-emerald-600 text-sm mb-2 tracking-wider uppercase font-black">02. Win Rate</div>
+            <div class="text-xl">商談成約率の向上</div>
+          </button><button type="button"
+            class="text-left p-6 rounded-2xl border-2 transition-all font-bold border-transparent hover:bg-gray-50 bg-white">
+            <div class="text-purple-600 text-sm mb-2 tracking-wider uppercase font-black">03. Admin Work</div>
+            <div class="text-xl">事務工数の削減</div>
+          </button></div>
+        <div
+          class="w-full lg:w-2/3 bg-white rounded-3xl p-8 shadow-sm border border-gray-100 flex flex-col justify-center">
+          <div class="mb-6 text-center h-32 overflow-hidden">
+            <h3 class="text-2xl font-black text-gray-800">資料送付からの案件化率 (%)</h3>
+            <p class="text-gray-500 font-medium mt-3 max-w-2xl mx-auto px-4 leading-relaxed italic">
+              資料を読み終わった瞬間のアプローチにより、離脱を防ぎ案件数を最大化します。</p>
+          </div>
+          <div class="relative h-[300px] flex justify-center w-full"><canvas role="img" height="300" width="600"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="max-w-7xl mx-auto px-6 py-24 bg-white relative overflow-hidden">
+      <div class="max-w-4xl mx-auto mb-20 text-center">
+        <h2 class="text-4xl md:text-6xl font-black mb-8 tracking-tighter text-gray-900 leading-tight"><span
+            class="inline-block break-keep">営業プロセスを</span><span class="inline-block break-keep">根底から変革する</span></h2>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-16 lg:gap-0 items-center group/section">
+        <div class="relative h-[400px] w-full"><svg class="w-full h-full overflow-visible" viewBox="0 0 500 400">
+            <line x1="50" y1="350" x2="450" y2="50" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round"></line>
+            <circle cx="50" cy="350" r="6" fill="#D1D5DB"></circle><text x="20" y="375" font-size="11" font-weight="800"
+              fill="#9CA3AF">問い合わせ</text>
+            <circle cx="183" cy="250" r="5" fill="#D1D5DB" opacity="0.3"></circle><text x="150" y="280" font-size="11"
+              font-weight="800" fill="#9CA3AF" opacity="0.3">日程調整</text>
+            <circle cx="316" cy="150" r="5" fill="#D1D5DB" opacity="0.3"></circle><text x="290" y="180" font-size="11"
+              font-weight="800" fill="#9CA3AF" opacity="0.3">1次商談</text>
+            <circle cx="450" cy="50" r="8" fill="#34D399"></circle><text x="420" y="30" font-size="11" font-weight="800"
+              fill="#34D399">成約 / 提案</text>
+            <path d="M 50,350 Q 150,50 450,50" fill="none" stroke="#60A5FA" stroke-width="4" stroke-dasharray="10, 10"
+              class="[stroke-dashoffset:1000] group-[.animate-arc]/section:[stroke-dashoffset:0] transition-[stroke-dashoffset] duration-[2s] ease-in-out">
+            </path>
+          </svg>
+          <div
+            class="absolute top-1/4 left-1/3 opacity-0 translate-y-5 group-[.animate-arc]/section:opacity-100 group-[.animate-arc]/section:translate-y-0 transition-all duration-700 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] delay-1000">
+            <div
+              class="bg-blue-600 text-white text-[10px] md:text-xs font-black px-5 py-2 rounded-full shadow-2xl flex items-center gap-2 whitespace-nowrap">
+              <span class="text-lg">⚡</span> AI商談ならリードタイム 0秒
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-6 w-full">
+          <div
+            class="w-full max-w-[380px] opacity-0 translate-x-10 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] [&amp;.reveal]:opacity-100 [&amp;.reveal]:translate-x-0 lg:ml-auto lg:mr-0">
+            <div
+              class="bg-white border border-black/5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] p-8 rounded-[40px] border-r-8 border-r-blue-400 transition-all duration-300">
+              <div class="flex items-center gap-4 mb-4"><span
+                  class="w-12 h-12 bg-blue-50 text-blue-500 rounded-2xl flex items-center justify-center text-3xl">⚡</span>
+                <h3 class="text-xl md:text-2xl font-black tracking-tight">「機会損失」の終わり</h3>
+              </div>
+              <p class="text-gray-500 font-bold leading-relaxed text-sm">
+                Web訪問の瞬間をAI Pigeon?が捕捉。顧客が一番話を聞きたい「今」を逃さず、確実な接点へと昇華させます。</p>
+            </div>
+          </div>
+          <div
+            class="w-full max-w-[380px] opacity-0 translate-x-10 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] [&amp;.reveal]:opacity-100 [&amp;.reveal]:translate-x-0 lg:ml-auto lg:mr-[12%]">
+            <div
+              class="bg-white border border-black/5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] p-8 rounded-[40px] border-r-8 border-r-emerald-400 transition-all duration-300">
+              <div class="flex items-center gap-4 mb-4"><span
+                  class="w-12 h-12 bg-emerald-50 text-emerald-500 rounded-2xl flex items-center justify-center text-2xl font-black italic">Goal</span>
+                <h3 class="text-xl md:text-2xl font-black tracking-tight">「正解」だけの対話</h3>
+              </div>
+              <p class="text-gray-500 font-bold leading-relaxed text-sm">シナリオに沿った確実な誘導。AIの迷いを排除し、最適化された最短ルートで成果へ直行させます。
+              </p>
+            </div>
+          </div>
+          <div
+            class="w-full max-w-[380px] opacity-0 translate-x-10 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] [&amp;.reveal]:opacity-100 [&amp;.reveal]:translate-x-0 lg:ml-auto lg:mr-[24%]">
+            <div
+              class="bg-white border border-black/5 shadow-[0_4px_20px_rgba(0,0,0,0.03)] p-8 rounded-[40px] border-r-8 border-r-purple-400 transition-all duration-300">
+              <div class="flex items-center gap-4 mb-4"><span
+                  class="w-12 h-12 bg-purple-50 text-purple-500 rounded-2xl flex items-center justify-center text-3xl">📈</span>
+                <h3 class="text-xl md:text-2xl font-black tracking-tight">離脱は「進化の種」</h3>
+              </div>
+              <p class="text-gray-500 font-bold leading-relaxed text-sm">離脱ポイントをAIが即座に特定。営業プロセスそのものをデータで研ぎ澄まし、勝率を最大化します。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions"
+      class="max-w-7xl mx-auto px-6 py-24 rounded-[40px] my-12 bg-gray-50 overflow-hidden text-center">
+      <div class="mb-20 space-y-4">
+        <h2 class="text-4xl md:text-6xl font-black tracking-tighter text-gray-900 leading-tight">教えるほどに研ぎ澄まされる</h2>
+        <p class="text-gray-600 font-bold max-w-2xl mx-auto leading-relaxed text-lg text-center">あなたの「勝ち筋」をインストールして<br
+            class="hidden md:block" />トップセールスの分身を創り上げる</p>
+      </div>
+      <div class="w-full overflow-hidden relative py-20 cursor-grab select-none"
+        style="perspective:1200px;mask-image:linear-gradient(to right, transparent, black 25%, black 75%, transparent);-webkit-mask-image:linear-gradient(to right, transparent, black 25%, black 75%, transparent)">
+        <div class="flex gap-8 w-max solutions-marquee">
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-white border-b-[6px] border-b-emerald-400" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-emerald-50 border-emerald-100 text-emerald-600 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border ">Functional</span><div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold">✓</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-900">自由なシナリオ分岐</h4>
+            <p class="text-sm font-bold leading-relaxed text-center whitespace-pre-line text-gray-500">独自の営業戦略をシナリオ化。確実なネクストアクションへ誘導。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-white border-b-[6px] border-b-emerald-400" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-emerald-50 border-emerald-100 text-emerald-600 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border ">Advanced</span><div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold">✓</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center bg-gradient-to-br from-blue-400 to-emerald-400 bg-clip-text text-transparent">商談の勝因解析</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-500">成約パターンをAIが自動分析。「なぜ売れたか」を組織の資産へ。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-white border-b-[6px] border-b-emerald-400" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-emerald-50 border-emerald-100 text-emerald-600 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border ">Released</span><div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold">✓</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-900">Chatツール連携</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-500">SlackやGoogle Chatと同期。見込み客の動きをリアルタイム通知。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-[#FAFBFC]" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-blue-50 text-blue-500 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border animate-pulse">In Dev</span><div class="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[8px] text-gray-300 font-bold">○</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-400">SFA自動転記</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-400">商談結果をCRMへ自動記録。一人の営業 of 事務時間を大幅解放。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-[#FAFBFC]" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-blue-50 text-blue-500 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border animate-pulse">Future</span><div class="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[8px] text-gray-300 font-bold">○</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-400">営業資料の自動生成</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-400">ヒアリング内容を即座に資料化。商談後、10秒で提案書を送付。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-[#FAFBFC]" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-blue-50 text-blue-500 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border animate-pulse">Roadmap</span><div class="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[8px] text-gray-300 font-bold">○</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-400">AIアバターの変更</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-400">業界やターゲットに合わせ、AIのビジュアルを自由自在に最適化。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-white border-b-[6px] border-b-emerald-400" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-emerald-50 border-emerald-100 text-emerald-600 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border ">Functional</span><div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold">✓</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-900">自由なシナリオ分岐</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-500">独自の営業戦略をシナリオ化。確実なネクストアクションへ誘導。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-white border-b-[6px] border-b-emerald-400" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-emerald-50 border-emerald-100 text-emerald-600 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border ">Advanced</span><div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold">✓</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center bg-gradient-to-br from-blue-400 to-emerald-400 bg-clip-text text-transparent">商談の勝因解析</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-500">成約パターンをAIが自動分析。「なぜ売れたか」を組織の資産へ。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-white border-b-[6px] border-b-emerald-400" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-emerald-50 border-emerald-100 text-emerald-600 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border ">Released</span><div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold">✓</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-900">Chatツール連携</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-500">SlackやGoogle Chatと同期。見込み客の動きをリアルタイム通知。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-[#FAFBFC]" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-blue-50 text-blue-500 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border animate-pulse">In Dev</span><div class="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[8px] text-gray-300 font-bold">○</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-400">SFA自動転記</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-400">商談結果をCRMへ自動記録。一人の営業 of 事務時間を大幅解放。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-[#FAFBFC]" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-blue-50 text-blue-500 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border animate-pulse">Future</span><div class="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[8px] text-gray-300 font-bold">○</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-400">営業資料の自動生成</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-400">ヒアリング内容を即座に資料化。商談後、10秒で提案書を送付。</p>
+          </div>
+          <div class="w-[320px] min-w-[320px] border border-gray-100 rounded-[36px] p-10 shrink-0 pointer-events-none bg-[#FAFBFC]" style="transform-origin:center center">
+            <div class="flex items-center justify-between mb-6"><span class="bg-blue-50 text-blue-500 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border animate-pulse">Roadmap</span><div class="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[8px] text-gray-300 font-bold">○</div></div>
+            <h4 class="text-2xl font-black mb-3 text-center text-gray-400">AIアバターの変更</h4>
+            <p class="text-sm font-bold relaxed text-center whitespace-pre-line text-gray-400">業界やターゲットに合わせ、AIのビジュアルを自由自在に最適化。</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-12 flex flex-col items-center gap-4">
+        <p class="text-sm text-gray-400 font-bold italic text-center">※ドラッグまたはスワイプで自由に確認いただけます。</p>
+      </div>
+    </section>
+
+    <section id="cta-section" class="max-w-7xl mx-auto px-6 py-20 text-center">
+      <div class="relative overflow-hidden bg-white rounded-[60px] border border-gray-100 shadow-2xl">
+        <div class="p-12 md:p-24 text-center space-y-10 text-gray-900">
+          <h2 class="text-4xl md:text-6xl font-black leading-tight tracking-tighter text-center">さあ、AI商談で新しい営業体験を。</h2>
+          <p class="text-lg md:text-2xl text-gray-600 max-w-3xl mx-auto font-medium leading-relaxed text-center">
+            「資料請求のあと、連絡が来ない」「日程調整だけで数日が過ぎる」<br />そんなこれまでの常識を, URL一つで塗り替えましょう。</p>
+          <div class="flex items-center justify-center"><a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSc-Psbz2XfLETN53LKhJX1JbR2PTxeBsJ8K8xbhOZ-ZEaFCmw/viewform?usp=pp_url&amp;entry.1784218845=lp"
+              target="_blank" rel="noopener noreferrer"
+              class="bg-gray-900 text-white px-12 py-6 rounded-[32px] text-xl md:text-2xl font-black shadow-2xl flex items-center gap-4 group hover:-translate-y-1 hover:shadow-[0_20px_40px_rgba(0,0,0,0.15)] transition-all duration-300"><span>ウェイティングリスト登録</span><span
+                class="group-hover:translate-x-2 transition-transform">→</span></a></div>
+          <p class="text-sm text-gray-400 font-bold uppercase tracking-widest mt-4 text-center">※ウェイティングリスト登録者から順次ご案内します
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-16 border-t border-gray-100 bg-white">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8 text-gray-500">
+      <div class="text-2xl font-black tracking-tighter text-gray-800">ゴリラセールス <span class="text-xl" role="img"
+          aria-label="バナナ">🍌</span></div>
+      <div class="flex space-x-10 text-[10px] font-bold uppercase tracking-widest"><a href="/privacy-policy"
+          class="hover:text-gray-800 transition-colors">プライバシーポリシー</a><span>利用規約</span><span>© 2026 Gorilla Sales
+          Inc.</span></div>
+    </div>
+  </footer>
+
+  <!-- 画面スクロールでフワッと表示される、モバイル・PC両対応の追従CTA（ウェイティングリスト登録はこちらから） -->
+  <div id="floating-cta" class="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 transform translate-y-24 opacity-0 transition-all duration-500 ease-out pointer-events-none w-[calc(100%-3rem)] md:w-auto">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-Psbz2XfLETN53LKhJX1JbR2PTxeBsJ8K8xbhOZ-ZEaFCmw/viewform?usp=pp_url&amp;entry.1784218845=lp" 
+       target="_blank" rel="noopener noreferrer"
+       class="flex items-center justify-center gap-3 bg-yellow-400 text-gray-900 hover:bg-yellow-500 px-6 py-4 rounded-full shadow-[0_12px_40px_rgba(250,204,21,0.5)] border border-yellow-300/40 font-black text-base hover:-translate-y-1 transition-all duration-300 group tracking-wider w-full md:w-auto">
+       <span class="text-xl flex items-center justify-center" role="img" aria-label="バナナ">🍌</span>
+       <span>ウェイティングリスト登録はこちらから</span>
+       <span class="transform group-hover:translate-x-1 transition-transform font-bold">→</span>
+    </a>
+  </div>
+
+  <script>
+    // ① アイコンの初期化
+    if (window.lucide) { lucide.createIcons(); }
+
+    // ② カウントダウンタイマー (2026年6月24日 12:00 JST)
+    (function() {
+        const targetDate = new Date('2026-06-24T12:00:00+09:00').getTime();
+        const elDays = document.getElementById('timer-days');
+        const elHours = document.getElementById('timer-hours');
+        const elMinutes = document.getElementById('timer-minutes');
+        const elSeconds = document.getElementById('timer-seconds');
+        if (elDays && elHours && elMinutes && elSeconds) {
+            function updateTimer() {
+                const now = new Date().getTime(); const difference = targetDate - now;
+                let days = 0, hours = 0, minutes = 0, seconds = 0;
+                if (difference > 0) {
+                    days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                    hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+                    minutes = Math.floor((difference / 1000 / 60) % 60);
+                    seconds = Math.floor((difference / 1000) % 60);
+                }
+                elDays.textContent = String(days).padStart(2, '0');
+                elHours.textContent = String(hours).padStart(2, '0');
+                elMinutes.textContent = String(minutes).padStart(2, '0');
+                elSeconds.textContent = String(seconds).padStart(2, '0');
+            }
+            updateTimer(); setInterval(updateTimer, 1000);
+        }
+    })();
+
+    // ③ 下部セクションのスクロール連動演出（矢印 of 伸長・カードの浮き上がり）の強制復旧
+    const animObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                if (entry.target.classList.contains('group/section')) {
+                    entry.target.classList.add('animate-arc');
+                    const path = entry.target.querySelector('path');
+                    if(path) { path.style.strokeDashoffset = "0"; }
+                }
+                if (entry.target.dataset.revealCard === "true") {
+                    entry.target.classList.add('reveal');
+                }
+            }
+        });
+    }, { threshold: 0.1 });
+
+    const groupSection = document.querySelector('.group\\/section');
+    if (groupSection) { animObserver.observe(groupSection); }
+
+    const revealCards = document.querySelectorAll('#features div[class*="opacity-0"][class*="translate-x-10"]');
+    revealCards.forEach(card => {
+        card.dataset.revealCard = "true";
+        animObserver.observe(card);
+    });
+
+    // ④ 実績グラフ（Canvas）の【確定発火アニメーション仕様】
+    const canvas = document.querySelector('#impact canvas');
+    if (canvas) {
+        const ctx = canvas.getContext('2d'); let currentChart;
+        const chartDataSets = {
+            0: { labels: ['従来（資料送付のみ）', 'ゴリラセールス導入後'], data: [12, 48], colors: ['#cbd5e1', '#3b82f6'], title: '資料送付からの案件化率 (%)', desc: '資料を読み終わった瞬間のアプローチにより、離脱を防ぎ案件数を最大化します。' },
+            1: { labels: ['従来（通常営業）', 'ゴリラセールス導入後'], data: [22, 65], colors: ['#cbd5e1', '#10b981'], title: '商談成約率の向上 (%)', desc: 'トップセールスの「勝ち筋」をAIが完全再現。誰が対応しても高い成約率を維持します。' },
+            2: { labels: ['従来（手動転記）', 'ゴリラセールス導入後'], data: [100, 15], colors: ['#cbd5e1', '#a855f7'], title: '事務工数の削減 (時間/月)', desc: 'SFAへの自動転記や資料生成により、これまで営業活動を圧迫していた事務作業を徹底解放します。' }
+        };
+        const h3 = document.querySelector('#impact h3'); const p = document.querySelector('#impact .mb-6 p');
+
+        // 🎯 どんな環境でも確実に「グンッ」と伸ばす2段階アップデート関数
+        function renderChart(index) {
+            const config = chartDataSets[index]; 
+            if (h3) h3.textContent = config.title; 
+            if (p) p.textContent = config.desc;
+            if (currentChart) { currentChart.destroy(); }
+            
+            // ステップ1：まずデータを[0, 0]で一瞬で枠だけ生成
+            currentChart = new Chart(ctx, {
+                type: 'bar', 
+                data: { labels: config.labels, datasets: [{ data: [0, 0], backgroundColor: config.colors, borderRadius: 12, borderSkipped: false, barPercentage: 0.5 }] },
+                options: { 
+                    responsive: true, 
+                    maintainAspectRatio: false, 
+                    animation: {
+                        duration: 1200,
+                        easing: 'easeOutQuart' // 滑らかに加速・減速する美しいイージング
+                    },
+                    plugins: { legend: { display: false } }, 
+                    scales: { y: { beginAtZero: true, grid: { display: false }, border: { display: false } }, x: { grid: { display: false }, border: { display: false }, ticks: { font: { weight: 'bold', size: 14 } } } } 
+                }
+            });
+
+            // ステップ2：50ミリ秒後に本番データを注入してupdate。これで100%目の前でグングン伸びます。
+            setTimeout(() => {
+                if (currentChart && currentChart.data && currentChart.data.datasets[0]) {
+                    currentChart.data.datasets[0].data = config.data;
+                    currentChart.update();
+                }
+            }, 50);
+        }
+
+        /* 🎯 グラフコンテナが視界に入ったことを検知してアニメーションをトリガー */
+        let chartRendered = false;
+        const chartObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !chartRendered) {
+                    renderChart(0);
+                    chartRendered = true;
+                    chartObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 }); // グラフエリアが10%見えたら即座にトリガー
+        
+        const impactSection = document.getElementById('impact');
+        if (impactSection) { chartObserver.observe(impactSection); }
+
+        const buttons = document.querySelectorAll('#impact button');
+        buttons.forEach((btn, idx) => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => { b.className = "text-left p-6 rounded-2xl border-2 transition-all font-bold border-transparent hover:bg-gray-50 bg-white"; });
+                const activeStyles = ['border-blue-500 bg-blue-50', 'border-emerald-500 bg-emerald-50', 'border-purple-500 bg-purple-50'];
+                btn.className = `text-left p-6 rounded-2xl border-2 transition-all font-bold ${activeStyles[idx]}`;
+                renderChart(idx);
+            });
+        });
+    }
+
+    // ⑤ ロードマップ（solutions-marquee）の高精度無限ループ＆手動ドラッグ/スワイプ完全実装
+    (function() {
+        const marquee = document.querySelector('.solutions-marquee');
+        if (!marquee) return;
+
+        let currentX = 0;
+        const speed = 0.9; 
+        let isDragging = false;
+        let isHovered = false;
+        let startX = 0;
+        let startY = 0;
+        let startXOffset = 0;
+        let isTouchDirectionChecked = false;
+        let isHorizontalSwipe = false;
+
+        let loopWidth = marquee.scrollWidth / 2;
+
+        window.addEventListener('resize', () => {
+            loopWidth = marquee.scrollWidth / 2;
+        });
+
+        function updateMarquee() {
+            if (!isDragging && !isHovered) {
+                currentX -= speed;
+                if (currentX <= -loopWidth) {
+                    currentX += loopWidth;
+                }
+                marquee.style.transform = `translateX(${currentX}px)`;
+            }
+            requestAnimationFrame(updateMarquee);
+        }
+
+        setTimeout(() => {
+            loopWidth = marquee.scrollWidth / 2;
+            requestAnimationFrame(updateMarquee);
+        }, 100);
+
+        const container = marquee.parentElement;
+        container.addEventListener('mouseenter', () => { isHovered = true; });
+        container.addEventListener('mouseleave', () => { isHovered = false; });
+
+        function dragStart(e) {
+            isDragging = true;
+            isTouchDirectionChecked = false;
+            isHorizontalSwipe = false;
+            startX = e.pageX || e.touches[0].pageX;
+            startY = e.pageY || e.touches[0].pageY;
+            startXOffset = currentX;
+            container.style.cursor = 'grabbing';
+        }
+
+        function dragMove(e) {
+            if (!isDragging) return;
+            
+            const x = e.pageX || e.touches[0].pageX;
+            const y = e.pageY || e.touches[0].pageY;
+            
+            if (e.touches && !isTouchDirectionChecked) {
+                const dx = Math.abs(x - startX);
+                const dy = Math.abs(y - startY);
+                if (dx > 5 || dy > 5) {
+                    if (dx > dy) {
+                        isHorizontalSwipe = true;
+                    }
+                    isTouchDirectionChecked = true;
+                }
+            }
+
+            if (!e.touches || isHorizontalSwipe) {
+                if (e.cancelable) e.preventDefault(); 
+                const walk = x - startX;
+                currentX = startXOffset + walk;
+
+                if (currentX <= -loopWidth) {
+                    currentX += loopWidth;
+                    startXOffset += loopWidth;
+                    startX = x;
+                } else if (currentX > 0) {
+                    currentX -= loopWidth;
+                    startXOffset -= loopWidth;
+                    startX = x;
+                }
+                marquee.style.transform = `translateX(${currentX}px)`;
+            } else {
+                isDragging = false;
+            }
+        }
+
+        function dragEnd() {
+            if (!isDragging) return;
+            isDragging = false;
+            container.style.cursor = 'grab';
+        }
+
+        container.addEventListener('mousedown', dragStart);
+        window.addEventListener('mousemove', dragMove);
+        window.addEventListener('mouseup', dragEnd);
+
+        container.addEventListener('touchstart', dragStart, { passive: true });
+        container.addEventListener('touchmove', dragMove, { passive: false });
+        container.addEventListener('touchend', dragEnd);
+    })();
+
+    // ⑥ 追従フローティングCTA（ウェイティングリスト登録はこちらから）の表示・非表示アニメーション制御
+    (function() {
+        const floatingCta = document.getElementById('floating-cta');
+        if (floatingCta) {
+            window.addEventListener('scroll', () => {
+                // スクロール量が400px（ファーストビュー動画を過ぎたあたり）を超えたらフワッと出現
+                if (window.scrollY > 400) {
+                    floatingCta.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+                } else {
+                    floatingCta.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+                }
+            }, { passive: true });
+        }
+    })();
+
+    // ⑦ 動画再生のインタラクティブ制御スクリプト（再生マークオーバーレイと連動）
+    (function() {
+        const video = document.getElementById('hero-video');
+        const overlay = document.getElementById('video-overlay');
+        if (video && overlay) {
+            // オーバーレイをクリックしたら動画を再生し、再生マークを非表示にする
+            overlay.addEventListener('click', function() {
+                video.play();
+                overlay.style.display = 'none';
+            });
+
+            // 動画自体のクリック時も再生・一時停止をトグル制御
+            video.addEventListener('click', function() {
+                if (video.paused) {
+                    video.play();
+                    overlay.style.display = 'none';
+                } else {
+                    video.pause();
+                    overlay.style.display = 'flex';
+                }
+            });
+
+            // ビデオ公式コントロールなどから再生された場合も再生マークを消す
+            video.addEventListener('play', function() {
+                overlay.style.display = 'none';
+            });
+
+            // ビデオ公式コントロールなどから一時停止された場合は再生マークを再表示する
+            video.addEventListener('pause', function() {
+                overlay.style.display = 'flex';
+            });
+        }
+    })();
+  </script>
+</body>
+
+</html>
